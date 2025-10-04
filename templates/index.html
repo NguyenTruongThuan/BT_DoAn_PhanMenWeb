@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+{% block content %}
+<div id="carouselExampleIndicators" class="carousel slide mb-4" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+  </div>
+  <div class="carousel-inner">
+    <!-- Chủ đề công nghệ -->
+    <div class="carousel-item active">
+      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80"
+           class="d-block w-100 rounded" alt="Công nghệ">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+        <h3>Tin tức Công nghệ</h3>
+        <p>Cập nhật xu hướng AI, IoT, Blockchain mới nhất.</p>
+      </div>
+    </div>
+    <!-- Chủ đề thể thao -->
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1606851094453-600a7f35eeb3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80"
+           class="d-block w-100 rounded" alt="Thể thao">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+        <h3>Tin tức Thể thao</h3>
+        <p>Những khoảnh khắc ấn tượng trên sân cỏ Việt Nam và thế giới.</p>
+      </div>
+    </div>
+    <!-- Chủ đề kinh tế -->
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1565372918675-f58f3f8a5b7c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80"
+           class="d-block w-100 rounded" alt="Kinh tế">
+      <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+        <h3>Tin tức Kinh tế</h3>
+        <p>Phân tích thị trường và xu hướng tài chính toàn cầu.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<div class="text-center">
+  <h2 class="mb-3">Chào mừng đến Website Tin Tức</h2>
+  <p class="lead">Trang web cập nhật nhanh nhất tin tức về công nghệ, thể thao, kinh tế và đời sống.</p>
+  <a href="{{ url_for('news_list') }}" class="btn btn-primary btn-lg mt-3">📰 Xem tin tức</a>
+</div>
+{% endblock %}

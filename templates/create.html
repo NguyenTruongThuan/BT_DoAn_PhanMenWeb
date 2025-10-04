@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Thêm bài viết</h2>
+<form method="post">
+  <input type="text" name="title" class="form-control mb-2" placeholder="Tiêu đề" required>
+  <textarea name="content" class="form-control mb-2" rows="6" placeholder="Nội dung"></textarea>
+  <input type="text" name="image" class="form-control mb-2" placeholder="Link hình ảnh">
+  <button type="submit" class="btn btn-success">Đăng</button>
+</form>
+{% endblock %}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Xóa bài viết</h2>
+<p>Bạn có chắc chắn muốn xóa: <b>{{ article['title'] }}</b>?</p>
+<form method="post">
+  <button type="submit" class="btn btn-danger">Xóa</button>
+  <a href="{{ url_for('news_list') }}" class="btn btn-secondary">Hủy</a>
+</form>
+{% endblock %}
